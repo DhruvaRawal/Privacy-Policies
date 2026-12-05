@@ -6,3 +6,4 @@ that app's `PRIVACY.md`.
 | App | Policy |
 |---|---|
 | Kalamkari | [kalamkari/PRIVACY.md](kalamkari/PRIVACY.md) |
+| EndLand | [endland/PRIVACY.md](endland/PRIVACY.md) |
