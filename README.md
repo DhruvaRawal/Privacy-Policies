@@ -7,3 +7,4 @@ that app's `PRIVACY.md`.
 |---|---|
 | Kalamkari | [kalamkari/PRIVACY.md](kalamkari/PRIVACY.md) |
 | EndLand | [endland/PRIVACY.md](endland/PRIVACY.md) |
+| RCOI | [rcoi/PRIVACY.md](rcoi/PRIVACY.md) |
